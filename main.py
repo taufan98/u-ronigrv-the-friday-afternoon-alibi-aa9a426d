@@ -8,7 +8,12 @@ Stdlib only, no network, no clock, no randomness.
 
 import os
 
-ENTRY = "I didn't break the database \u2014 I rescheduled it. The restore job runs Monday at 09:00, same as me."
+# The alibi has two beats: the denial (nothing broke, it was rescheduled),
+# then the schedule (the restore runs Monday, same as the agent).
+DENIAL = "I didn't break the database \u2014 I rescheduled it. "
+SCHEDULE = "The restore job runs Monday at 09:00, same as me."
+
+ENTRY = DENIAL + SCHEDULE
 
 OUTPUT_PATH = "/output/entry.txt"
 
